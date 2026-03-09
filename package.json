@@ -1,0 +1,10 @@
+{
+  "name": "cursor-test",
+  "version": "1.0.0",
+  "description": "Demo Hello World program in JavaScript (Node + browser)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "hello": "node index.js"
+  }
+}
